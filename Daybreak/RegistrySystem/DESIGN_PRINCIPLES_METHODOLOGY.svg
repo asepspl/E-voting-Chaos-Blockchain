@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title description">
+  <title id="title">Metodologi Design Principles RegistrySystem</title>
+  <desc id="description">Siklus enam tahap untuk menerapkan prinsip desain: pahami konteks, petakan alur, pilih prinsip, rancang UI, uji skenario, dan iterasi. Empat lensa prinsip menjaga kejelasan operasional, keamanan, inklusi, dan ketahanan.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#52636b"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; }
+      .eyebrow { font-size: 15px; font-weight: 700; letter-spacing: 2px; }
+      .heading { font-size: 38px; font-weight: 750; }
+      .subheading { font-size: 18px; }
+      .step-title { font-size: 20px; font-weight: 700; }
+      .body { font-size: 15px; }
+      .small { font-size: 13px; }
+      .lens-title { font-size: 18px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1120" fill="#f4f3ee"/>
+  <path d="M0 0H1600V18H0Z" fill="#176b68"/>
+
+  <text x="72" y="76" class="eyebrow" fill="#176b68">REGISTRYSYSTEM / PANDUAN PRODUK</text>
+  <text x="72" y="130" class="heading" fill="#17272b">Metodologi Design Principles</text>
+  <text x="72" y="164" class="subheading" fill="#52636b">Dari konteks kerja berisiko tinggi menuju pengalaman operasional yang jelas, aman, dan dapat diperiksa.</text>
+
+  <rect x="72" y="194" width="1456" height="64" rx="8" fill="#173e40"/>
+  <text x="100" y="222" class="eyebrow" fill="#9fdbcb">TUJUAN DESAIN</text>
+  <text x="100" y="244" class="body" fill="#ffffff">Membantu operator bertindak tepat, memahami dampak, dan memverifikasi hasil tanpa menutupi ketidakpastian.</text>
+
+  <text x="72" y="306" class="eyebrow" fill="#52636b">SIKLUS PENERAPAN / ULANGI SAAT ALUR ATAU RISIKO BERUBAH</text>
+
+  <g>
+    <rect x="72" y="330" width="220" height="220" rx="8" fill="#ffffff" stroke="#cbd7d2" stroke-width="2"/>
+    <circle cx="102" cy="366" r="18" fill="#176b68"/>
+    <text x="102" y="372" text-anchor="middle" class="small" font-weight="700" fill="#ffffff">1</text>
+    <text x="130" y="372" class="step-title" fill="#17272b">Pahami konteks</text>
+    <text x="92" y="414" class="body" fill="#52636b">
+      <tspan x="92" dy="0">Kenali pengguna, tugas,</tspan>
+      <tspan x="92" dy="22">batas sistem, dan dampak</tspan>
+      <tspan x="92" dy="22">jika terjadi kesalahan.</tspan>
+    </text>
+    <line x1="92" y1="494" x2="272" y2="494" stroke="#dfe6e2"/>
+    <text x="92" y="520" class="small" font-weight="700" fill="#176b68">HASIL: tujuan + risiko</text>
+  </g>
+
+  <line x1="296" y1="440" x2="318" y2="440" stroke="#52636b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="326" y="330" width="220" height="220" rx="8" fill="#ffffff" stroke="#cbd7d2" stroke-width="2"/>
+    <circle cx="356" cy="366" r="18" fill="#176b68"/>
+    <text x="356" y="372" text-anchor="middle" class="small" font-weight="700" fill="#ffffff">2</text>
+    <text x="384" y="372" class="step-title" fill="#17272b">Petakan alur</text>
+    <text x="346" y="414" class="body" fill="#52636b">
+      <tspan x="346" dy="0">Telusuri data masuk hingga</tspan>
+      <tspan x="346" dy="22">hasil terkonfirmasi; tandai</tspan>
+      <tspan x="346" dy="22">titik ragu dan serah-terima.</tspan>
+    </text>
+    <line x1="346" y1="494" x2="526" y2="494" stroke="#dfe6e2"/>
+    <text x="346" y="520" class="small" font-weight="700" fill="#176b68">HASIL: alur + status</text>
+  </g>
+
+  <line x1="550" y1="440" x2="572" y2="440" stroke="#52636b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="580" y="330" width="220" height="220" rx="8" fill="#ffffff" stroke="#d6c99e" stroke-width="2"/>
+    <circle cx="610" cy="366" r="18" fill="#a66b18"/>
+    <text x="610" y="372" text-anchor="middle" class="small" font-weight="700" fill="#ffffff">3</text>
+    <text x="638" y="372" class="step-title" fill="#17272b">Pilih prinsip</text>
+    <text x="600" y="414" class="body" fill="#52636b">
+      <tspan x="600" dy="0">Gunakan empat lensa di</tspan>
+      <tspan x="600" dy="22">bawah untuk menetapkan</tspan>
+      <tspan x="600" dy="22">batas keputusan desain.</tspan>
+    </text>
+    <line x1="600" y1="494" x2="780" y2="494" stroke="#e9e2cf"/>
+    <text x="600" y="520" class="small" font-weight="700" fill="#8b5b18">HASIL: kriteria desain</text>
+  </g>
+
+  <line x1="804" y1="440" x2="826" y2="440" stroke="#52636b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="834" y="330" width="220" height="220" rx="8" fill="#ffffff" stroke="#cbd7d2" stroke-width="2"/>
+    <circle cx="864" cy="366" r="18" fill="#176b68"/>
+    <text x="864" y="372" text-anchor="middle" class="small" font-weight="700" fill="#ffffff">4</text>
+    <text x="892" y="372" class="step-title" fill="#17272b">Rancang UI</text>
+    <text x="854" y="414" class="body" fill="#52636b">
+      <tspan x="854" dy="0">Terjemahkan kriteria ke</tspan>
+      <tspan x="854" dy="22">default aman, status jujur,</tspan>
+      <tspan x="854" dy="22">konfirmasi, dan pemulihan.</tspan>
+    </text>
+    <line x1="854" y1="494" x2="1034" y2="494" stroke="#dfe6e2"/>
+    <text x="854" y="520" class="small" font-weight="700" fill="#176b68">HASIL: pola antarmuka</text>
+  </g>
+
+  <line x1="1058" y1="440" x2="1080" y2="440" stroke="#52636b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="1088" y="330" width="220" height="220" rx="8" fill="#ffffff" stroke="#cbd7d2" stroke-width="2"/>
+    <circle cx="1118" cy="366" r="18" fill="#176b68"/>
+    <text x="1118" y="372" text-anchor="middle" class="small" font-weight="700" fill="#ffffff">5</text>
+    <text x="1146" y="372" class="step-title" fill="#17272b">Uji skenario</text>
+    <text x="1108" y="414" class="body" fill="#52636b">
+      <tspan x="1108" dy="0">Coba alur normal, gagal,</tspan>
+      <tspan x="1108" dy="22">tertunda, berisiko, dan</tspan>
+      <tspan x="1108" dy="22">berbagai bahasa/perangkat.</tspan>
+    </text>
+    <line x1="1108" y1="494" x2="1288" y2="494" stroke="#dfe6e2"/>
+    <text x="1108" y="520" class="small" font-weight="700" fill="#176b68">HASIL: bukti + celah</text>
+  </g>
+
+  <line x1="1312" y1="440" x2="1334" y2="440" stroke="#52636b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="1342" y="330" width="186" height="220" rx="8" fill="#173e40"/>
+    <circle cx="1372" cy="366" r="18" fill="#9fdbcb"/>
+    <text x="1372" y="372" text-anchor="middle" class="small" font-weight="700" fill="#173e40">6</text>
+    <text x="1400" y="372" class="step-title" fill="#ffffff">Iterasi</text>
+    <text x="1362" y="414" class="body" fill="#e2efeb">
+      <tspan x="1362" dy="0">Perbaiki celah, ukur</tspan>
+      <tspan x="1362" dy="22">dampak, lalu tinjau</tspan>
+      <tspan x="1362" dy="22">ulang saat konteks berubah.</tspan>
+    </text>
+    <line x1="1362" y1="494" x2="1508" y2="494" stroke="#527b77"/>
+    <text x="1362" y="520" class="small" font-weight="700" fill="#9fdbcb">HASIL: siklus baru</text>
+  </g>
+
+  <text x="72" y="608" class="eyebrow" fill="#52636b">EMPAT LENSA UNTUK MENGUBAH PRINSIP MENJADI KEPUTUSAN</text>
+
+  <g>
+    <rect x="72" y="632" width="350" height="166" rx="8" fill="#e4efeb" stroke="#b8d1c8"/>
+    <rect x="72" y="632" width="7" height="166" rx="3" fill="#176b68"/>
+    <text x="98" y="670" class="lens-title" fill="#173e40">01 / Operasi &amp; status</text>
+    <text x="98" y="705" class="body" fill="#354b4e">
+      <tspan x="98" dy="0">Dahulukan tugas, tampilkan status yang</tspan>
+      <tspan x="98" dy="22">dapat dipercaya, dan bantu pemulihan.</tspan>
+    </text>
+    <text x="98" y="770" class="small" font-weight="700" fill="#176b68">PRINSIP 1, 2, 7</text>
+  </g>
+
+  <g>
+    <rect x="448" y="632" width="350" height="166" rx="8" fill="#f4ead8" stroke="#dfc89e"/>
+    <rect x="448" y="632" width="7" height="166" rx="3" fill="#a66b18"/>
+    <text x="474" y="670" class="lens-title" fill="#513d20">02 / Keamanan &amp; integritas</text>
+    <text x="474" y="705" class="body" fill="#514a3e">
+      <tspan x="474" dy="0">Lindungi data, jelaskan konsekuensi,</tspan>
+      <tspan x="474" dy="22">dan pilih default yang aman.</tspan>
+    </text>
+    <text x="474" y="770" class="small" font-weight="700" fill="#8b5b18">PRINSIP 3, 4, 5, 6</text>
+  </g>
+
+  <g>
+    <rect x="824" y="632" width="350" height="166" rx="8" fill="#e8eaf2" stroke="#c5cadd"/>
+    <rect x="824" y="632" width="7" height="166" rx="3" fill="#58658f"/>
+    <text x="850" y="670" class="lens-title" fill="#303b63">03 / Inklusi &amp; konsistensi</text>
+    <text x="850" y="705" class="body" fill="#454b5d">
+      <tspan x="850" dy="0">Jaga istilah, aksesibilitas, dan hierarki</tspan>
+      <tspan x="850" dy="22">visual tetap konsisten lintas bahasa.</tspan>
+    </text>
+    <text x="850" y="770" class="small" font-weight="700" fill="#58658f">PRINSIP 8, 9</text>
+  </g>
+
+  <g>
+    <rect x="1200" y="632" width="328" height="166" rx="8" fill="#f3e6e2" stroke="#dfc2b8"/>
+    <rect x="1200" y="632" width="7" height="166" rx="3" fill="#a84f3e"/>
+    <text x="1226" y="670" class="lens-title" fill="#66352d">04 / Ketahanan</text>
+    <text x="1226" y="705" class="body" fill="#57433f">
+      <tspan x="1226" dy="0">Rancang keadaan lambat, kosong, gagal,</tspan>
+      <tspan x="1226" dy="22">dan data kedaluwarsa sejak awal.</tspan>
+    </text>
+    <text x="1226" y="770" class="small" font-weight="700" fill="#a84f3e">PRINSIP 10</text>
+  </g>
+
+  <rect x="72" y="834" width="1456" height="174" rx="8" fill="#ffffff" stroke="#d5ddd8" stroke-width="2"/>
+  <text x="100" y="874" class="eyebrow" fill="#176b68">GERBANG VALIDASI / DESAIN SIAP DITERAPKAN JIKA</text>
+  <g class="body" fill="#354b4e">
+    <circle cx="108" cy="918" r="5" fill="#176b68"/>
+    <text x="124" y="924">Tugas dan dampaknya jelas.</text>
+    <circle cx="108" cy="962" r="5" fill="#176b68"/>
+    <text x="124" y="968">Status sesuai bukti yang tersedia.</text>
+    <circle cx="592" cy="918" r="5" fill="#a66b18"/>
+    <text x="608" y="924">Data sensitif dan tindakan berisiko terlindungi.</text>
+    <circle cx="592" cy="962" r="5" fill="#a66b18"/>
+    <text x="608" y="968">Pengguna punya langkah pemulihan yang aman.</text>
+    <circle cx="1130" cy="918" r="5" fill="#58658f"/>
+    <text x="1146" y="924">Alur tetap terbaca lintas konteks.</text>
+    <circle cx="1130" cy="962" r="5" fill="#58658f"/>
+    <text x="1146" y="968">Klaim keamanan tidak melampaui verifikasi.</text>
+  </g>
+
+  <path d="M1450 1036 C1450 1080 150 1080 150 1036" fill="none" stroke="#52636b" stroke-width="2" stroke-dasharray="7 7" marker-end="url(#arrow)"/>
+  <text x="800" y="1072" text-anchor="middle" class="small" font-weight="700" fill="#52636b">HASIL PENGUJIAN DAN UMPAN BALIK KEMBALI MENJADI KONTEKS DESAIN</text>
+</svg>

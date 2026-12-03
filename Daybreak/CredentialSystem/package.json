@@ -1,0 +1,46 @@
+{
+  "name": "frontendvotesystem",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbo",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "monitor": "npx tsx scripts/voteMonitorCli.ts",
+    "stats": "npx tsx scripts/voteStatsCli.ts",
+    "dashboard": "npx tsx scripts/voteDashboardCli.ts",
+    "snark:setup": "node scripts/download-snark-artifacts.js"
+  },
+  "dependencies": {
+    "@noble/hashes": "^2.2.0",
+    "@noble/post-quantum": "^0.6.1",
+    "@semaphore-protocol/group": "^4.14.3",
+    "@semaphore-protocol/identity": "^4.14.3",
+    "@semaphore-protocol/proof": "^4.14.3",
+    "autoprefixer": "^10.5.0",
+    "crypto-js": "^4.2.0",
+    "dotenv": "^17.4.2",
+    "ethers": "^6.16.0",
+    "framer-motion": "^12.38.0",
+    "keccak256": "^1.0.6",
+    "lucide-react": "^1.11.0",
+    "merkletreejs": "^0.6.0",
+    "next": "16.2.4",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "snarkjs": "^0.7.6",
+    "thirdweb": "^5.119.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.2.4",
+    "@types/crypto-js": "^4.2.2",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.4",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
